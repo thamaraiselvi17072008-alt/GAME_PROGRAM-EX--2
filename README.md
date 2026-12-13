@@ -63,11 +63,15 @@ Input: Damage (float) Health = Health - Damage If Health <= 0 Call OnDeath (Disa
 
 <img width="516" height="215" alt="image" src="https://github.com/user-attachments/assets/00502b70-1118-4fb7-b389-f95ac28e3bd3" />
 
+
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/f314e56a-fd13-40d3-9279-0f3599348550" />
+
 
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/c3fe582b-dd1e-4cd0-85f1-07ce66dfe0a5" />
 
+
 <img width="1182" height="572" alt="image" src="https://github.com/user-attachments/assets/759e35b4-5818-4abe-8729-0d0ae61a9870" />
+
 
 ## RESULT:
 
