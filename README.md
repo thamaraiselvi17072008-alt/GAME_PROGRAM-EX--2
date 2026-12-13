@@ -1,14 +1,15 @@
 # GAME_PROGRAM-EX--2
+EXP:2 - Create a player movement using character, collectable, player health and score 
 ```
 Name: THAMARAISELVI V
 Reg No: 212225040467
 Date : 22-10-2026
 
 ```
-## Aim
+## AIM:
 Create a playable third-person character in Unreal Engine that can move and run, collect coin-like collectibles, track a Score and Player Health, and display both on-screen (UI).
 
-## Overview:
+## OVERVIEW:
 1. Player Character (BP_PlayerCharacter) — handles movement, input, health, and overlaps with collectables.
 2. Collectable (BP_Collectable) — simple actor with collision that gives score (and optionally health) when overlapped.
 3. UI (WBP_HUD) — UMG Widget showing Score and Health values.
@@ -58,7 +59,7 @@ BP_PlayerCharacter → ApplyDamage (Custom Event)
 
 Input: Damage (float) Health = Health - Damage If Health <= 0 Call OnDeath (Disable Input; show Game Over) Update HUD: Call UpdateHealthDisplay
 
-## Output:
+## OUTPUT:
 
 <img width="516" height="215" alt="image" src="https://github.com/user-attachments/assets/00502b70-1118-4fb7-b389-f95ac28e3bd3" />
 
@@ -68,7 +69,7 @@ Input: Damage (float) Health = Health - Damage If Health <= 0 Call OnDeath (Disa
 
 <img width="1182" height="572" alt="image" src="https://github.com/user-attachments/assets/759e35b4-5818-4abe-8729-0d0ae61a9870" />
 
-## Result :
+## RESULT:
 
 The AI character successfully roams within the defined NavMesh area, choosing random destinations at intervals using the Behavior Tree logic.
 
